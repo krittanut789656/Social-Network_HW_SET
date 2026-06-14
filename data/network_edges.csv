@@ -1,0 +1,251 @@
+﻿source,target,relationship,shareholder_rank,holding_percent,weight
+ADVANC,บริษัท  กัลฟ์ ดีเวลลอปเมนท์ จำกัด (มหาชน),major_shareholder,1,40.44,40.44
+ADVANC,SINGTEL STRATEGIC INVESTMENTS PTE LTD.,major_shareholder,2,19.1,19.1
+ADVANC,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,3,7.63,7.63
+ADVANC,RAFFLE NOMINEES (PTE) LTD S/A SINGTEL STRATEGIC INVESTMENTS PTE LTD.,major_shareholder,4,5.67,5.67
+ADVANC,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,5,2.97,2.97
+AOT,กระทรวงการคลัง,major_shareholder,1,70.0,70.0
+AOT,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,3.28,3.28
+AOT,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,3,2.42,2.42
+AOT,สำนักงานประกันสังคม,major_shareholder,4,1.37,1.37
+AOT,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,5,1.2,1.2
+AWC,บริษัท  ทีซีซี บริหารธุรกิจ จำกัด,major_shareholder,1,44.96,44.96
+AWC,บริษัท  ทีซีซี รีเทล จำกัด,major_shareholder,2,29.98,29.98
+AWC,NOMURA SINGAPORE LIMITED-CUSTOMER SEGREGATED ACCOUNT,major_shareholder,3,4.47,4.47
+AWC,UBS AG SINGAPORE BRANCH - FOR CLIENTS' ACCOUNTS,major_shareholder,4,2.16,2.16
+AWC,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,5,1.91,1.91
+BANPU,บริษัท  น้ำตาลมิตรผล จำกัด,major_shareholder,1,8.26,8.26
+BANPU,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,7.98,7.98
+BANPU,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,3,2.93,2.93
+BANPU,นาย ประทีป ตั้งมติธรรม,major_shareholder,4,1.98,1.98
+BANPU,บริษัท  ทุนมิตรสยาม จำกัด,major_shareholder,5,1.73,1.73
+BBL,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,1,23.38,23.38
+BBL,บริษัท  ซิตี้เรียลตี้ จำกัด,major_shareholder,2,4.7,4.7
+BBL,สำนักงานประกันสังคม,major_shareholder,3,4.0,4.0
+BBL,STATE STREET EUROPE LIMITED,major_shareholder,4,2.73,2.73
+BBL,STATE STREET BANK AND TRUST COMPANY,major_shareholder,5,2.51,2.51
+BDMS,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,1,9.7,9.7
+BDMS,นาย ปราเสริฐ ปราสาททองโอสถ,major_shareholder,2,9.18,9.18
+BDMS,น.ส. ปรมาภรณ์ ปราสาททองโอสถ,major_shareholder,3,5.91,5.91
+BDMS,บริษัท  วิริยะประกันภัย จำกัด (มหาชน),major_shareholder,4,4.27,4.27
+BDMS,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,5,3.78,3.78
+BEM,บริษัท  ช.การช่าง จำกัด (มหาชน),major_shareholder,1,42.26,42.26
+BEM,การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย,major_shareholder,2,8.22,8.22
+BEM,ธนาคาร  กรุงไทย จำกัด (มหาชน),major_shareholder,3,5.33,5.33
+BEM,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,4,3.16,3.16
+BEM,สำนักงานประกันสังคม,major_shareholder,5,3.05,3.05
+BH,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,1,10.63,10.63
+BH,บริษัท  กรุงเทพประกันภัย จำกัด (มหาชน),major_shareholder,2,9.96,9.96
+BH,UOB KAY HIAN (HONG KONG) LIMITED - Client Account,major_shareholder,3,7.78,7.78
+BH,ธนาคาร  กรุงเทพ จำกัด (มหาชน),major_shareholder,4,6.7,6.7
+BH,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,5,3.56,3.56
+BJC,บริษัท  ทีซีซี คอร์ปอเรชั่น จำกัด,major_shareholder,1,45.68,45.68
+BJC,บริษัท  ทีซีซี โฮลดิ้งส์ (2519) จำกัด,major_shareholder,2,29.32,29.32
+BJC,สำนักงานประกันสังคม,major_shareholder,3,4.1,4.1
+BJC,RAFFLES NOMINEES (PTE) LIMITED,major_shareholder,4,3.92,3.92
+BJC,THE BANK OF NEW YORK (NOMINEES) LIMITED,major_shareholder,5,2.58,2.58
+BTS,นาย คีรี กาญจนพาสน์,major_shareholder,1,31.73,31.73
+BTS,นาย กวิน กาญจนพาสน์,major_shareholder,2,11.17,11.17
+BTS,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,3,5.5,5.5
+BTS,ธนาคาร  กรุงเทพ จำกัด (มหาชน),major_shareholder,4,4.48,4.48
+BTS,CITIBANK NOMINEES SINGAPORE PTE LTD-A/C GIC C,major_shareholder,5,3.19,3.19
+CBG,บริษัท  เสถียรธรรมโฮลดิ้ง จำกัด,major_shareholder,1,25.01,25.01
+CBG,น.ส. ณัฐชไม ถนอมบูรณ์เจริญ,major_shareholder,2,21.0,21.0
+CBG,นาย ยืนยง โอภากุล,major_shareholder,3,7.05,7.05
+CBG,UBS AG SINGAPORE BRANCH - FOR CLIENTS' ACCOUNTS,major_shareholder,4,4.59,4.59
+CBG,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,5,3.16,3.16
+CCET,KINPO ELECTRONICS. INC.,major_shareholder,1,49.99,49.99
+CCET,FAR EASTERN INTERNATIONAL BANK,major_shareholder,2,15.84,15.84
+CCET,KGI ASIA LIMITED,major_shareholder,3,15.1,15.1
+CCET,นาย วิทิต พงศ์พิโรดม,major_shareholder,4,2.34,2.34
+CCET,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,5,1.62,1.62
+CENTEL,บริษัท  เตียง จิราธิวัฒน์ จำกัด,major_shareholder,1,5.0,5.0
+CENTEL,UBS AG SINGAPORE BRANCH - FOR CLIENTS' ACCOUNTS,major_shareholder,2,3.79,3.79
+CENTEL,นาย นิติ โอสถานุเคราะห์,major_shareholder,3,3.06,3.06
+CENTEL,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,4,2.57,2.57
+CENTEL,นาย สุทธิเกียรติ จิราธิวัฒน์,major_shareholder,5,2.31,2.31
+COM7,นาย สุระ คณิตทวีกุล,major_shareholder,1,25.18,25.18
+COM7,นาย พงศ์ศักดิ์ ธรรมธัชอารี,major_shareholder,2,19.95,19.95
+COM7,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,3,9.2,9.2
+COM7,THE BANK OF NEW YORK MELLON,major_shareholder,4,4.35,4.35
+COM7,น.ส. อารี ปรีชานุกูล,major_shareholder,5,2.98,2.98
+CPALL,บริษัท  ซี.พี.เมอร์แชนไดซิ่ง จำกัด,major_shareholder,1,30.42,30.42
+CPALL,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,9.67,9.67
+CPALL,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,3,3.59,3.59
+CPALL,สำนักงานประกันสังคม,major_shareholder,4,3.43,3.43
+CPALL,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,5,3.21,3.21
+CPF,บริษัท  เครือเจริญโภคภัณฑ์ จำกัด,major_shareholder,1,25.04,25.04
+CPF,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,10.32,10.32
+CPF,UBS AG LONDON BRANCH,major_shareholder,3,9.19,9.19
+CPF,บริษัท  เจริญโภคภัณฑ์โฮลดิ้ง จำกัด,major_shareholder,4,8.85,8.85
+CPF,บริษัท  เจริญโภคภัณฑ์อาหาร จำกัด (มหาชน),major_shareholder,5,2.94,2.94
+CPN,บริษัท  เซ็นทรัลโฮลดิ้ง จำกัด,major_shareholder,1,26.21,26.21
+CPN,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,6.87,6.87
+CPN,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,3,3.49,3.49
+CPN,สำนักงานประกันสังคม,major_shareholder,4,3.33,3.33
+CPN,นาย นิติ โอสถานุเคราะห์,major_shareholder,5,2.39,2.39
+CRC,บริษัท  ห้างเซ็นทรัล ดีพาทเมนท์สโตร์ จำกัด,major_shareholder,1,35.06,35.06
+CRC,Deutsche Bank AG Singapore PWM,major_shareholder,2,4.61,4.61
+CRC,สำนักงานประกันสังคม,major_shareholder,3,3.28,3.28
+CRC,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,4,2.77,2.77
+CRC,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,5,1.74,1.74
+DELTA,DELTA ELECTRONICS INT'L (SINGAPORE) PTE. LTD.,major_shareholder,1,42.85,42.85
+DELTA,CITI (NOMINEES) LIMITED-CBHK-PBGSG-RESTRICTED SHARES,major_shareholder,2,13.86,13.86
+DELTA,DELTA INTERNATIONAL HOLDING LIMITED B.V.,major_shareholder,3,12.71,12.71
+DELTA,DELTA ELECTRONICS INC.,major_shareholder,4,5.54,5.54
+DELTA,UBS AG HONG KONG BRANCH - FOR CLIENTS' ACCOUNTS,major_shareholder,5,4.38,4.38
+EGCO,การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย,major_shareholder,1,25.41,25.41
+EGCO,TEPDIA Generating B.V.,major_shareholder,2,22.42,22.42
+EGCO,สหกรณ์ ออมทรัพย์การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย จำกัด,major_shareholder,3,6.33,6.33
+EGCO,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,4,5.08,5.08
+EGCO,สำนักงานประกันสังคม,major_shareholder,5,4.58,4.58
+GPSC,บริษัท  ปตท. จำกัด (มหาชน),major_shareholder,1,47.27,47.27
+GPSC,บริษัท  พีทีที โกลบอล เคมิคอล จำกัด (มหาชน),major_shareholder,2,10.0,10.0
+GPSC,บริษัท  ไทยออยล์ จำกัด (มหาชน),major_shareholder,3,10.0,10.0
+GPSC,บริษัท  สยาม แมนเนจเม้นท์ โฮลดิ้ง จำกัด,major_shareholder,4,7.96,7.96
+GPSC,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,5,2.89,2.89
+GULF,นาย สารัชถ์ รัตนาวะดี,major_shareholder,1,29.28,29.28
+GULF,UBS AG SINGAPORE BRANCH - FOR CLIENTS' ACCOUNTS,major_shareholder,2,10.12,10.12
+GULF,GULF CAPITAL HOLDINGS LIMITED,major_shareholder,3,8.0,8.0
+GULF,SINGTEL GLOBAL INVESTMENT PTE. LTD.,major_shareholder,4,7.73,7.73
+GULF,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,5,4.29,4.29
+HMPRO,บริษัท  แลนด์ แอนด์ เฮ้าส์ จำกัด (มหาชน),major_shareholder,1,30.23,30.23
+HMPRO,บริษัท  ควอลิตี้เฮ้าส์ จำกัด (มหาชน),major_shareholder,2,19.87,19.87
+HMPRO,นาย นิติ โอสถานุเคราะห์,major_shareholder,3,5.27,5.27
+HMPRO,สำนักงานประกันสังคม,major_shareholder,4,4.79,4.79
+HMPRO,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,5,3.74,3.74
+IVL,บริษัท  อินโดรามา รีซอสเซส จำกัด,major_shareholder,1,65.69,65.69
+IVL,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,5.85,5.85
+IVL,ธนาคาร  กรุงเทพ จำกัด (มหาชน),major_shareholder,3,4.83,4.83
+IVL,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,4,3.49,3.49
+IVL,สำนักงานประกันสังคม,major_shareholder,5,1.68,1.68
+KBANK,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,1,12.76,12.76
+KBANK,บริษัท  กัลฟ์ ดีเวลลอปเมนท์ จำกัด (มหาชน),major_shareholder,2,9.99,9.99
+KBANK,STATE STREET EUROPE LIMITED,major_shareholder,3,5.85,5.85
+KBANK,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,4,4.29,4.29
+KBANK,STATE STREET BANK AND TRUST COMPANY,major_shareholder,5,3.9,3.9
+KKP,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,1,14.63,14.63
+KKP,บริษัท  โชติธนวัฒน์ จำกัด,major_shareholder,2,5.33,5.33
+KKP,บริษัท  น้ำตาลตะวันออก จำกัด,major_shareholder,3,4.66,4.66
+KKP,น.ส. ฐิตินันท์ วัธนเวคิน,major_shareholder,4,4.09,4.09
+KKP,ธนาคาร  เกียรตินาคินภัทร จำกัด (มหาชน),major_shareholder,5,4.01,4.01
+KTB,กองทุน  เพื่อการฟื้นฟูและพัฒนาระบบสถาบันการเงิน,major_shareholder,1,55.07,55.07
+KTB,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,8.16,8.16
+KTB,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,3,3.16,3.16
+KTB,STATE STREET EUROPE LIMITED,major_shareholder,4,1.77,1.77
+KTB,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,5,1.75,1.75
+KTC,ธนาคาร  กรุงไทย จำกัด (มหาชน),major_shareholder,1,49.29,49.29
+KTC,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,6.55,6.55
+KTC,นาย มงคล ประกิตชัยวัฒนา,major_shareholder,3,5.37,5.37
+KTC,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,4,2.07,2.07
+KTC,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,5,1.72,1.72
+LH,นาย อนันต์ อัศวโภคิน,major_shareholder,1,24.23,24.23
+LH,สำนักงานประกันสังคม,major_shareholder,2,6.39,6.39
+LH,บริษัท  เมย์แลนด์ จำกัด,major_shareholder,3,5.67,5.67
+LH,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,4,5.34,5.34
+LH,THE BANK OF NEW YORK MELLON,major_shareholder,5,2.6,2.6
+MINT,บริษัท  ไมเนอร์ โฮลดิ้ง (ไทย) จำกัด,major_shareholder,1,16.17,16.17
+MINT,UBS AG SINGAPORE BRANCH - FOR CLIENTS' ACCOUNTS,major_shareholder,2,11.55,11.55
+MINT,นาย นิติ โอสถานุเคราะห์,major_shareholder,3,9.84,9.84
+MINT,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,4,6.5,6.5
+MINT,สำนักงานประกันสังคม,major_shareholder,5,3.62,3.62
+MTC,นาง ดาวนภา พัชรชัย,major_shareholder,1,33.96,33.96
+MTC,นาย ปริทัศน์ เพชรอำไพ,major_shareholder,2,14.34,14.34
+MTC,นาย ศึกษิต พัชรชัย,major_shareholder,3,14.15,14.15
+MTC,UBS AG SINGAPORE BRANCH - FOR CLIENTS' ACCOUNTS,major_shareholder,4,5.2,5.2
+MTC,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,5,3.21,3.21
+OR,บริษัท  ปตท. จำกัด (มหาชน),major_shareholder,1,75.0,75.0
+OR,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,1.71,1.71
+OR,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,3,1.57,1.57
+OR,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,4,0.87,0.87
+OR,ชุมนุมสหกรณ์ออมทรัพย์ แห่งประเทศไทย จำกัด,major_shareholder,5,0.63,0.63
+OSP,นาย นิติ โอสถานุเคราะห์,major_shareholder,1,24.07,24.07
+OSP,"BANK JULIUS BAER & CO. LTD, SINGAPORE",major_shareholder,2,8.69,8.69
+OSP,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,3,3.9,3.9
+OSP,นาย ภาสุรี โอสถานุเคราะห์,major_shareholder,4,3.35,3.35
+OSP,น.ส. เกสรา โอสถานุเคราะห์,major_shareholder,5,3.14,3.14
+PTT,กระทรวงการคลัง,major_shareholder,1,51.38,51.38
+PTT,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,2,7.83,7.83
+PTT,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,3,5.95,5.95
+PTT,ชุมนุมสหกรณ์ออมทรัพย์ แห่งประเทศไทย จำกัด,major_shareholder,4,2.06,2.06
+PTT,สำนักงานประกันสังคม,major_shareholder,5,1.77,1.77
+PTTEP,บริษัท  ปตท. จำกัด (มหาชน),major_shareholder,1,63.79,63.79
+PTTEP,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,6.69,6.69
+PTTEP,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,3,1.76,1.76
+PTTEP,STATE STREET EUROPE LIMITED,major_shareholder,4,1.71,1.71
+PTTEP,บริษัท  สยาม แมนเนจเม้นท์ โฮลดิ้ง จำกัด,major_shareholder,5,1.5,1.5
+PTTGC,บริษัท  ปตท. จำกัด (มหาชน),major_shareholder,1,45.18,45.18
+PTTGC,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,5.28,5.28
+PTTGC,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,3,3.36,3.36
+PTTGC,บริษัท  สยาม แมนเนจเม้นท์ โฮลดิ้ง จำกัด,major_shareholder,4,3.0,3.0
+PTTGC,STATE STREET EUROPE LIMITED,major_shareholder,5,2.53,2.53
+RATCH,การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย,major_shareholder,1,45.0,45.0
+RATCH,สหกรณ์ ออมทรัพย์การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย จำกัด,major_shareholder,2,6.19,6.19
+RATCH,สำนักงานประกันสังคม,major_shareholder,3,4.68,4.68
+RATCH,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,4,3.77,3.77
+RATCH,นาย ประทีป ตั้งมติธรรม,major_shareholder,5,1.26,1.26
+SAWAD,น.ส. ธิดา แก้วบุตตา,major_shareholder,1,16.18,16.18
+SAWAD,UBS AG SINGAPORE BRANCH - FOR CLIENTS' ACCOUNTS,major_shareholder,2,11.74,11.74
+SAWAD,น.ส. ดวงใจ แก้วบุตตา,major_shareholder,3,8.14,8.14
+SAWAD,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,4,6.21,6.21
+SAWAD,นาง จริยา แก้วบุตตา,major_shareholder,5,5.94,5.94
+SCB,พระบาทสมเด็จพระวชิรเกล้าเจ้าอยู่หัว,major_shareholder,1,23.58,23.58
+SCB,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,2,23.32,23.32
+SCB,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,3,5.41,5.41
+SCB,สำนักงานประกันสังคม,major_shareholder,4,3.06,3.06
+SCB,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,5,3.04,3.04
+SCC,พระบาทสมเด็จพระวชิรเกล้าเจ้าอยู่หัว,major_shareholder,1,33.64,33.64
+SCC,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,7.66,7.66
+SCC,สำนักงานประกันสังคม,major_shareholder,3,5.59,5.59
+SCC,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,4,3.16,3.16
+SCC,STATE STREET EUROPE LIMITED,major_shareholder,5,1.8,1.8
+SCGP,บริษัท  ปูนซิเมนต์ไทย จำกัด (มหาชน),major_shareholder,1,72.12,72.12
+SCGP,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,2.32,2.32
+SCGP,สำนักงานประกันสังคม,major_shareholder,3,1.81,1.81
+SCGP,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,4,1.8,1.8
+SCGP,บริษัท  ทุนลดาวัลย์ จำกัด,major_shareholder,5,1.75,1.75
+TCAP,บริษัท  เอ็ม บี เค จำกัด (มหาชน),major_shareholder,1,24.9,24.9
+TCAP,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,8.03,8.03
+TCAP,นาย สมชาย ลิ้มถิรคุณ,major_shareholder,3,2.55,2.55
+TCAP,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,4,2.43,2.43
+TCAP,DBS BANK LTD. AC DBS NOMINEES-PB CLIENTS,major_shareholder,5,1.95,1.95
+TIDLOR,ธนาคาร  กรุงศรีอยุธยา จำกัด (มหาชน),major_shareholder,1,46.51,46.51
+TIDLOR,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,4.87,4.87
+TIDLOR,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,3,3.49,3.49
+TIDLOR,"HOTAI FINANCE CO., LTD.",major_shareholder,4,3.08,3.08
+TIDLOR,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,5,2.01,2.01
+TISCO,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,1,11.96,11.96
+TISCO,CDIB & PARTNERS INVESTMENT HOLDING PTE.LTD.,major_shareholder,2,10.0,10.0
+TISCO,TOKYO CENTURY CORPORATION,major_shareholder,3,4.93,4.93
+TISCO,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,4,3.28,3.28
+TISCO,บริษัท  ทุนธนชาต จำกัด (มหาชน),major_shareholder,5,1.68,1.68
+TLI,บริษัท  วี.ซี.สมบัติ จำกัด,major_shareholder,1,50.81,50.81
+TLI,N.C.B.TRUST LIMITED-CBNA LDN MEIJI YASUDA LIFE G-A 091,major_shareholder,2,17.0,17.0
+TLI,HER SING (H.K.) LIMITED,major_shareholder,3,5.6,5.6
+TLI,BNP PARIBAS SINGAPORE BRANCH,major_shareholder,4,1.93,1.93
+TLI,กองทุนรวม  วายุภักษ์หนึ่ง,major_shareholder,5,1.77,1.77
+TOP,บริษัท  ปตท. จำกัด (มหาชน),major_shareholder,1,45.03,45.03
+TOP,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,11.51,11.51
+TOP,SOUTH EAST ASIA UK (TYPE C) NOMINEES LIMITED,major_shareholder,3,3.37,3.37
+TOP,บริษัท  สยาม แมนเนจเม้นท์ โฮลดิ้ง จำกัด,major_shareholder,4,2.97,2.97
+TOP,THE BANK OF NEW YORK MELLON,major_shareholder,5,2.09,2.09
+TRUE,บริษัท  อไรซ์ ดิจิทัล เทคโนโลยี จำกัด,major_shareholder,1,24.95,24.95
+TRUE,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,11.87,11.87
+TRUE,บริษัท  ซีพีเอช เทลโค จำกัด,major_shareholder,3,10.69,10.69
+TRUE,บริษัท  เครือเจริญโภคภัณฑ์ จำกัด,major_shareholder,4,9.04,9.04
+TRUE,CHINA MOBILE INTERNATIONAL HOLDINGS LIMITED,major_shareholder,5,7.81,7.81
+TTB,บริษัท  ทุนธนชาต จำกัด (มหาชน),major_shareholder,1,24.37,24.37
+TTB,ING BANK N.V.,major_shareholder,2,21.69,21.69
+TTB,กระทรวงการคลัง,major_shareholder,3,11.65,11.65
+TTB,ธนาคาร  ทหารไทยธนชาต จำกัด (มหาชน),major_shareholder,4,5.93,5.93
+TTB,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,5,5.68,5.68
+TU,บริษัท  ไทยยูเนี่ยน กรุ๊ป จำกัด (มหาชน),major_shareholder,1,9.4,9.4
+TU,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,2,8.66,8.66
+TU,นาย ธีรพงศ์ จันศิริ,major_shareholder,3,5.74,5.74
+TU,"MITSUBISHI UFJ MORGAN STANLEY SECURITIES CO.,LTD.",major_shareholder,4,5.61,5.61
+TU,นาย เชง นิรุตตินานนท์,major_shareholder,5,4.71,4.71
+WHA,น.ส. จรีพร จารุกรสกุล,major_shareholder,1,23.49,23.49
+WHA,น.ส. ชัชชมนต์ อนันตประยูร,major_shareholder,2,9.07,9.07
+WHA,บริษัท  ไทยเอ็นวีดีอาร์ จำกัด,major_shareholder,3,7.17,7.17
+WHA,นาย นิติ โอสถานุเคราะห์,major_shareholder,4,4.6,4.6
+WHA,นาย ชัยวัฒน์ พู่พิสุทธิ์,major_shareholder,5,4.55,4.55
